@@ -93,7 +93,8 @@ context-converter/
 ```bash
 git clone https://github.com/you/context-converter.git
 cd context-converter
-python -m venv .venv && source .venv/bin/activate
+# python -m venv .venv && source .venv/bin/activate
+python3 -m venv venvMy && source venvMy/bin/activate
 pip install -r requirements.txt
 ```
 
